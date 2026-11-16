@@ -4,6 +4,13 @@
   programs.yazi = {
     enable = true;
 
+
+    settings = {
+      mgr = {
+        ratio = [ 1 3 4 ];
+      };
+    };
+
     flavors = {
       "rose-pine-moon" = pkgs.fetchFromGitHub {
         owner = "Mintass";
