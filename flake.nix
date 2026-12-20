@@ -65,20 +65,6 @@
         pkgs-unstable = import nixpkgs-unstable {
           system = "x86_64-linux";
           config.allowUnfree = true;
-          overlays = [
-            (final: prev: {
-              # nixpkgs 的 cargo setup hook 现在会导出 AWS_LC_SYS_USE_SYSTEM=1，
-              # 要求 aws-lc-sys >= 0.42 链接系统 aws-lc；而 splayer-next 1.1.0
-              # 的 buildInputs 里没有 aws-lc，导致构建直接失败
-              # （上游 nixpkgs 在 splayer-next 1.2.0 中已修复）。
-              # 这里改回用 crate 自带的 aws-lc 源码静态编译（旧版 nixpkgs 的行为）。
-              splayer-next = prev.splayer-next.overrideAttrs (old: {
-                env = (old.env or { }) // {
-                  AWS_LC_SYS_USE_SYSTEM = "0";
-                };
-              });
-            })
-          ];
         };
       };
 

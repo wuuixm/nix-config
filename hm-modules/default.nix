@@ -58,7 +58,6 @@ in
     manix
     fastfetch
     google-chrome
-    pkgs-unstable.splayer-next
     inputs.helium.packages.${pkgs.system}.default
     mpv
     imv
