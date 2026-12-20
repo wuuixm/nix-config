@@ -16,9 +16,9 @@
       };
 
       git = {
-        pagers = [
+        diffRenderers = [
           {
-            pager = "${pkgs.delta}/bin/delta --dark --paging=never";
+            command = "${pkgs.delta}/bin/delta --dark --paging=never";
             colorArg = "always";
           }
         ];

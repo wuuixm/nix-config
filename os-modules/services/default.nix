@@ -10,6 +10,12 @@
     asusctl
     os-prober
     xwayland-satellite
+    (heroic.override {
+      extraPkgs = p: with p; [
+       wineWow64Packages.stagingFull   
+       gamescope gamemode mangohud
+     ];
+   })
   ];
 
   services.flatpak.enable = true;
@@ -43,4 +49,7 @@
       setSocketVariable = true;
     };
   };
+
+  hardware.nvidia-container-toolkit.enable = true;
+  
 }

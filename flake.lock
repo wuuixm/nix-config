@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1790734419,
-        "narHash": "sha256-n7wew722m1OTBT9DOIMxNX/NF4zfsSUABAO5eW3wikE=",
+        "lastModified": 1792507013,
+        "narHash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U=",
         "ref": "refs/heads/main",
-        "rev": "3daa710894355fa2fad8243380af373a2b4046ef",
+        "rev": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ryantm/agenix.git"
@@ -30,10 +30,10 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1791539179,
-        "narHash": "sha256-bd1tn/DCeoRT+q3uaJpZP66h0VtXqiv4OY6QdKoMW8w=",
+        "lastModified": 1793895218,
+        "narHash": "sha256-Ca0He88cg3qSX7MVTcwbgw74RuwmcA+ZwzVjqX72JAs=",
         "ref": "refs/heads/main",
-        "rev": "0df2692a56b16a6101e0ad6ed0133c59241b9591",
+        "rev": "ef91010a4fcc551b5cb24f52608dc8d45c527d9d",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/schembriaiden/helium-browser-nix-flake.git"
@@ -51,10 +51,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1790996401,
-        "narHash": "sha256-f+kOxEmOUnQazVAmGg0i8hzwgd1kX/geY+k/Dpheye8=",
+        "lastModified": 1796054176,
+        "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
         "ref": "release-26.05",
-        "rev": "db7d5e2332710f5abb088f6b5de927d7f9511b35",
+        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager.git"
@@ -68,10 +68,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1791426274,
-        "narHash": "sha256-MWhktfFtFE8Jl7bf9Pkp7TR5MSdYCjCswSo0Gkb4ywc=",
+        "lastModified": 1796098639,
+        "narHash": "sha256-1y2szwdr6vwZPJjJIPUh8pK+OFvCTaKpjpRpqIEb+dA=",
         "ref": "nixos-26.05",
-        "rev": "7c8764b7c7b09b34f632464276218ef9090eaa11",
+        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -85,11 +85,11 @@
     },
     "nixpkgs-darwin": {
       "locked": {
-        "lastModified": 1791447531,
-        "narHash": "sha256-AsoGS8G2y3shwAtQWQhgV4Fa3uw6qzFejfqSblOGkhE=",
+        "lastModified": 1793671242,
+        "narHash": "sha256-FXXhGUZDRvPAdKFx/eF4E/WG3BnzvkCW2V/Qzs4KBoA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "55afc4c3adc7194df3b96d43b7d18bf8131bfcfa",
+        "rev": "4ad2eda5f89410d94c57449a70d08935d9bbb4f6",
         "type": "github"
       },
       "original": {
@@ -101,10 +101,10 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1791487292,
-        "narHash": "sha256-tqM7xDEsaeK1p6VvRygeZ9LkQRpUUkbRT02BHv6hnTM=",
+        "lastModified": 1796090349,
+        "narHash": "sha256-5srci57zsJ5GoJXaLjCpxTUI/D8FJTt+uDCcC4gMcC0=",
         "ref": "nixpkgs-unstable",
-        "rev": "8edc0c72e3a38faf5434e40d1f19431125fe4b30",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -123,10 +123,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1791682125,
-        "narHash": "sha256-HUs9ctVMfcdY4oVOsUMIJBNgmZl6nJA4zgvIfEE7jTM=",
+        "lastModified": 1796151197,
+        "narHash": "sha256-kjYkw1SZ73ptXPO+kbPkuxM4OfODvm9jBu6xYmOErVg=",
         "ref": "refs/heads/main",
-        "rev": "9b35d0f7da2cfae45f8173b871e5204fe10d360c",
+        "rev": "08c4d509483e66b83da15a3db511307bb5b8ffad",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/noctalia.git"
@@ -146,10 +146,10 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1791071455,
-        "narHash": "sha256-8HLuqM4LXv+ZYfvCRLnWJt1aeDc0voIOiosJ/h05TwU=",
+        "lastModified": 1793420874,
+        "narHash": "sha256-lBv6q6DMaUTbYYy+6LgpFs8w+hEwcBkmnYEFGkDBfrQ=",
         "ref": "refs/heads/master",
-        "rev": "40cb0e9c3b8515180dfa04d2aebc602437e8cbbb",
+        "rev": "3152572478f6b7198094abc4b875676227089786",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/BX-Team/Nyx.git"
@@ -163,10 +163,10 @@
     "res-moqi-rime": {
       "flake": false,
       "locked": {
-        "lastModified": 1790043832,
-        "narHash": "sha256-rhWu8LOF0ATHGTOzG83hcU8ODdQ+DQf5ruwOU9WWvQ0=",
+        "lastModified": 1796106359,
+        "narHash": "sha256-Vwe88uxNc8O83X6uTV5SJDISYwoAi1NU3XFFEDsgRFk=",
         "ref": "refs/heads/main",
-        "rev": "c7c6de782c14c27541f7a8ce12be900f1f046f43",
+        "rev": "59a13d6fc266f13d9299dbaaa00344c571d5d3e1",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/gaboolic/rime-shuangpin-fuzhuma.git"
@@ -186,8 +186,7 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "noctalia": "noctalia",
         "nyx": "nyx",
-        "res-moqi-rime": "res-moqi-rime",
-        "rust-overlay": "rust-overlay_2"
+        "res-moqi-rime": "res-moqi-rime"
       }
     },
     "rust-overlay": {
@@ -209,27 +208,6 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "type": "github"
-      }
-    },
-    "rust-overlay_2": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791620365,
-        "narHash": "sha256-CVZXIDNw7HEwyD8X6q9Ln370Sc0ZqRlTzDRwOZ1hJMY=",
-        "ref": "refs/heads/master",
-        "rev": "e90fafa71b440fabcd52dd7fb017ab2da81c781a",
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/oxalica/rust-overlay"
-      },
-      "original": {
-        "shallow": true,
-        "type": "git",
-        "url": "https://github.com/oxalica/rust-overlay"
       }
     },
     "systems": {
@@ -267,11 +245,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1731533236,
-        "narHash": "sha256-l0KFg5HjrsfsO/JpG+r7fRrqm12kzFHyUHqHCVpMMbI=",
+        "lastModified": 1791914995,
+        "narHash": "sha256-Zf/xfQEAasnwnmEfHqW/4hjDE/s44yn2hD4RuVIZRjA=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
+        "rev": "b7a79d3fea1e214f6d668d521cecec0c01e26544",
         "type": "github"
       },
       "original": {
