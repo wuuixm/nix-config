@@ -34,6 +34,9 @@
 
   programs.nyx = {
     enable = true;
+    package = inputs.nyx.packages.${pkgs.stdenv.hostPlatform.system}.nyx.overrideAttrs (old: {
+      buildInputs = (old.buildInputs or [ ]) ++ [ pkgs.aws-lc ];
+    });
     service = {
       enable = true;
       user = "wuuixm";
