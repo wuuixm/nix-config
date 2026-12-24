@@ -29,7 +29,7 @@ A NixOS configuration built with Flakes, integrating Home Manager for user envir
 │   ├── agenix/                    # Secret management (aria2-rpc-secret, github-token, deepseek-gardenia)
 │   ├── aria2/                     # Aria2 downloader with systemd user service (RPC :6800)
 │   ├── btop/                      # btop system monitor
-│   ├── evil-helix/                # Helix editor (evil-helix vim fork)
+│   ├── helix/                     # Helix editor
 │   ├── fastfetch/                 # System info with auto-selected logo & custom borders
 │   ├── fish/                      # Fish shell (vi-bindings, auto i<module> abbreviations)
 │   ├── ghostty/                   # Ghostty terminal (custom GLSL shaders, Matugen theme)
@@ -134,7 +134,7 @@ Fish provides short abbreviations for these (`hm-modules/fish/default.nix`):
 | [lsd](https://github.com/lsd-rs/lsd) | `ls` with icons and colours (Rust) |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | Smarter `cd` (Rust) |
 | [btop](https://github.com/aristocratos/btop) | Resource monitor |
-| [Helix (evil-helix)](https://github.com/The-Devoy/evil-helix) | Modal editor (Helix fork with vim mode) |
+| [Helix](https://helix-editor.com) | Modal editor |
 | [Ghostty](https://ghostty.org/) | GPU-accelerated terminal emulator (custom shaders, Matugen theme) |
 | [lazygit](https://github.com/jesseduffield/lazygit) | TUI git client (delta pager) |
 | [matugen](https://github.com/InioX/matugen) | Material color-scheme generator (dynamic niri/ghostty theming) |

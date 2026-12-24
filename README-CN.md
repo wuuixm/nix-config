@@ -29,7 +29,7 @@
 │   ├── agenix/                    # 密钥管理（aria2-rpc-secret, github-token, deepseek-gardenia）
 │   ├── aria2/                     # Aria2 下载器（systemd 用户服务，RPC :6800）
 │   ├── btop/                      # btop 系统监视器
-│   ├── evil-helix/                # Helix 编辑器（evil-helix vim 分支）
+│   ├── helix/                     # Helix 编辑器
 │   ├── fastfetch/                 # 系统信息显示（自动选择 logo、自定义边框）
 │   ├── fish/                      # Fish 终端（vi 模式、自动生成 i<模块名> 缩写）
 │   ├── ghostty/                   # Ghostty 终端模拟器（自定义 GLSL 着色器、Matugen 主题）
@@ -134,7 +134,7 @@ Fish 已提供对应缩写（见 `hm-modules/fish/default.nix`）：
 | [lsd](https://github.com/lsd-rs/lsd) | `ls` 替代，带图标和颜色（Rust） |
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | 智能目录跳转（Rust） |
 | [btop](https://github.com/aristocratos/btop) | 系统资源监视器 |
-| [Helix (evil-helix)](https://github.com/The-Devoy/evil-helix) | 模态编辑器（Helix vim 分支） |
+| [Helix](https://helix-editor.com) | 模态编辑器 |
 | [Ghostty](https://ghostty.org/) | GPU 加速终端模拟器（自定义着色器、Matugen 主题） |
 | [lazygit](https://github.com/jesseduffield/lazygit) | Git TUI 客户端（delta 分页） |
 | [matugen](https://github.com/InioX/matugen) | Material 配色生成器（niri/ghostty 动态主题） |

@@ -42,6 +42,15 @@
 
   hardware.bluetooth.enable = true;
 
+  services.udev.extraRules = ''
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ENV{HID_NAME}=="RK AS68*", MODE="0660", GROUP="users", TAG+="uaccess"
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{modalias}=="hid:b0005g0001v0000000Ep00003412", MODE="0660", GROUP="users", TAG+="uaccess"
+    KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{modalias}=="hid:b0003g0001v0000258Ap0000027A", MODE="0660", GROUP="users", TAG+="uaccess"
+
+    KERNEL=="ttyUSB*|ttyACM*", SUBSYSTEM=="tty", MODE="0660", GROUP="users", TAG+="uaccess"
+    SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="303a|0483|1a86|10c4|0403|2e8a|2341", MODE="0660", GROUP="users", TAG+="uaccess"
+  '';
+
   services.power-profiles-daemon.enable = true;
   services.upower.enable = true;
 }
