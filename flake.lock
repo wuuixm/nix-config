@@ -67,10 +67,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797719385,
-        "narHash": "sha256-UgwRsfGoNoMjKFOyAY/xWPsF2XcxUUAt54h///W4ceU=",
+        "lastModified": 1797992934,
+        "narHash": "sha256-87L3IbZXHiTMm++tTFFuX8MmiGxnsxYRj16TOZ4z6iw=",
         "ref": "nixos-26.11",
-        "rev": "278fc0985ac9e8660f513971a9192699f0b63dd1",
+        "rev": "a70507a5bf7d2cf17e49402ec3da4471a4d2867d",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -84,10 +84,10 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1797493581,
-        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
+        "lastModified": 1798117420,
+        "narHash": "sha256-3JbMOm22c9+edqJPdHHyrNy2zn7h1H2W5NJuYBT8C/M=",
         "ref": "nixpkgs-unstable",
-        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "rev": "c6886d43ba48ee635b6fdd0959ce725b4d72efd2",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -106,10 +106,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797793478,
-        "narHash": "sha256-nGXTmXryp3BAT0o1+9aIglZamMt4WvRBkyfuPrqsJdA=",
+        "lastModified": 1798276497,
+        "narHash": "sha256-IZGtjjYusNZOTJduSlwYMMcNYdF+Z9QtldmZjiyylVE=",
         "ref": "refs/heads/main",
-        "rev": "8d0b311c9200c1e0aa4df0c62c4e2a88c406c93c",
+        "rev": "75567806512148785942533c525e9a6f11d6ee3b",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/noctalia-dev/noctalia.git"
@@ -146,10 +146,10 @@
     "res-moqi-rime": {
       "flake": false,
       "locked": {
-        "lastModified": 1797796019,
-        "narHash": "sha256-ZahSwsH497wFZnjEep9QtHlYJTVg7dBuZSwM2YYzrng=",
+        "lastModified": 1798232782,
+        "narHash": "sha256-lko9UBEOdqMl7ykNJrRY/AB1SaW4JwFEQa0vyvC9ht0=",
         "ref": "refs/heads/main",
-        "rev": "0bb2bdd028d4aaf045ccfefb25862c11e82632ac",
+        "rev": "22f25b6de72ad5b0279657e7d144e4f0161b27a2",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/gaboolic/rime-shuangpin-fuzhuma.git"
